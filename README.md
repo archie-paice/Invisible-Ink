@@ -1,12 +1,12 @@
 # Invisible Ink
 
-A booking system for a piercing studio, written in C# / WPF (.NET 6). Receptionists book appointments and record customer health checks, and each piercer sees their own schedule.
+A booking system for a piercing studio, written in C# / WPF (.NET 10). Receptionists book appointments and record customer health checks, and each piercer sees their own schedule.
 
 The app uses a local **SQLite** database (`invisibleink.db`, created next to the exe on first run). The schema and test data are in [`InvisibleInk/DemoDatabase.cs`](InvisibleInk/DemoDatabase.cs). Delete the file to reset it.
 
 ## Build and run
 
-Requires the .NET SDK (6 or later) on Windows.
+Requires the .NET 10 SDK (or later) on Windows.
 
 ```
 dotnet run --project InvisibleInk
